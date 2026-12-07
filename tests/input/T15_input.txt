@@ -1,0 +1,4 @@
+open A1
+deposit A1 100
+transfer A1 A9 50
+history A1

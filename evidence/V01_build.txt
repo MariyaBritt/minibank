@@ -1,0 +1,22 @@
+V01. Сборка и запуск финальной версии
+дата: 06.12.2026
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)
+OpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)
+javac 17.0.21.1
+
+$ javac -encoding UTF-8 -d out src/MiniBank.java src/Account.java
+(сборка без ошибок и предупреждений)
+
+$ java -cp out MiniBank < tests/input/T16_input.txt
+OK
+OK 5000
+OK
+OK 3000
+DEPOSIT 5000
+TRANSFER_OUT 2000
+TRANSFER_IN 2000
+(код возврата: 0)
+
+$ java -cp out MiniBank < tests/input/T20_input.txt
+(пустой вывод, код возврата: 0)

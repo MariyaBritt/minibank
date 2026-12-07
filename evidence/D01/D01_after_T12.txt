@@ -1,0 +1,9 @@
+D01, шаг 2: та же проверка T12 после исправления (src/MiniBank.java)
+
+$ javac -encoding UTF-8 -d out src/MiniBank.java src/Account.java
+$ java -cp out MiniBank < tests/input/T12_input.txt
+OK
+OK 999999
+OK
+OK 0
+(код возврата: 0)

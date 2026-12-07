@@ -1,0 +1,4 @@
+OK
+OK 5000
+OK
+ERR FUNDS

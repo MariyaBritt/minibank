@@ -1,0 +1,4 @@
+open A1
+deposit A1 999999
+open A2
+transfer A1 A2 999999

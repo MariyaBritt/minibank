@@ -1,0 +1,2 @@
+open A1
+deposit A1 -500

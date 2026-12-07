@@ -1,0 +1,2 @@
+open A1
+print A1

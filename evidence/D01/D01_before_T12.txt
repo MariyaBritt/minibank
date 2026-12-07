@@ -1,0 +1,12 @@
+D01, шаг 1: проверка T12 на версии со сбоем (evidence/D01/v1/MiniBank.java)
+
+$ javac -encoding UTF-8 -d out evidence/D01/v1/MiniBank.java src/Account.java
+$ java -cp out MiniBank < tests/input/T12_input.txt
+OK
+OK 999999
+OK
+ERR FUNDS
+(код возврата: 0)
+
+ожидалось по R05: OK / OK 999999 / OK / OK 0
+получено: последняя строка ERR FUNDS - перевод на всю сумму отклонён
